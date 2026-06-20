@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/djdonikay/Desktop/adhd-project/src/components /Users/djdonikay/Desktop/adhd-project/public /Users/djdonikay/Desktop/adhd-project/supabase/functions/pick-task)",
+      "Bash(npm install *)",
+      "Bash(npm info *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(kill %1)"
+    ],
+    "additionalDirectories": [
+      "/Users/djdonikay/Desktop/adhd-project/src"
+    ]
+  }
+}
